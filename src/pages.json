@@ -1,0 +1,82 @@
+{
+	"easycom": {
+		"autoscan": true,
+		"custom": {
+			"^u--(.*)": "uview-plus/components/u-$1/u-$1.vue",
+			"^up-(.*)": "uview-plus/components/u-$1/u-$1.vue",
+			"^u-([^-].*)": "uview-plus/components/u-$1/u-$1.vue"
+		}
+	},
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "首页",
+				"navigationBarBackgroundColor": "#fff"
+				// "navigationStyle": "custom"
+				
+			}
+		},
+		{
+			"path": "pages/dine/index",
+			"style": {
+				"navigationBarTitleText": "商城",
+				"navigationBarBackgroundColor": "#fff"
+			}
+		},
+		{
+			"path": "pages/order/index",
+			"style": {
+				"navigationBarTitleText": "订单",
+				"navigationBarBackgroundColor": "#fff"
+			}
+		},
+		{
+			"path": "pages/mine/index",
+			"style": {
+				"navigationBarTitleText": "个人中心",
+				"navigationBarBackgroundColor": "#fff"
+				// "navigationStyle": "custom"
+				
+			}
+		}
+	],
+
+	"tabBar": {
+		"color": "#999999",
+		"selectedColor": "#00663A",
+		"borderStyle": "white",
+		"list": [
+			{
+				"pagePath": "pages/index/index",
+				"iconPath": "/static/tabbar-icon/index.png",
+				"selectedIconPath": "/static/tabbar-icon/index_a.png",
+				"text": "首页"
+			},
+			{
+				"pagePath": "pages/dine/index",
+				"iconPath": "/static/tabbar-icon/dine.png",
+				"selectedIconPath": "/static/tabbar-icon/dine_a.png",
+				"text": "商城"
+			},
+			{
+				"pagePath": "pages/order/index",
+				"iconPath": "/static/tabbar-icon/order.png",
+				"selectedIconPath": "/static/tabbar-icon/order_a.png",
+				"text": "订单"
+			},
+			{
+				"pagePath": "pages/mine/index",
+				"iconPath": "/static/tabbar-icon/mine.png",
+				"selectedIconPath": "/static/tabbar-icon/mine_a.png",
+				"text": "个人中心"
+			}
+		]
+	},
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	}
+}
