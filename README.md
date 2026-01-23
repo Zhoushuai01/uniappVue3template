@@ -225,7 +225,7 @@ API 请求配置位于 `src/config/app.js` 文件中的 `baseURL` 配置项，�
 }
 </style>
 ```
-### 删除uniapp自带的顶部栏后，为防止打包app后，手机运行，全局背景色遮盖住手机状态栏，在每个组件内配置此代码
+### 删除uniapp自带的顶部栏后，为防止打包app后，手机运行，全局背景色遮盖住手机状态栏，在每个组件内配置此代码（示例），取到状态栏的高度，自定义
 const systemInfo = uni.getSystemInfoSync();
 statusBarHeight.value = (systemInfo.statusBarHeight * 4) < 160 ? 160 : systemInfo.statusBarHeight * 4;
   
